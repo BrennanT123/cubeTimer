@@ -4,7 +4,7 @@ import { API_LINK } from "../utl/constants";
 import { useEffect, useState, useRef } from "react";
 
 import Canvas from "./canvas";
-import { useOutletContext } from "react-router-dom";
+import { data, useOutletContext } from "react-router-dom";
 
 export function SolveChart({ solves }) {
   const { newSolve, setNewSolve } = useOutletContext();
@@ -51,6 +51,7 @@ export function SolveChart({ solves }) {
       {!loading && (
         <>
           <Canvas containerRef={containerRef} solves={allSolves}></Canvas>
+          <span>Number of Solves Displayed on Chart: </span>
           <input
             ref={solveNumRef}
             type="number"
@@ -58,7 +59,7 @@ export function SolveChart({ solves }) {
             id="numberOfSolves"
             defaultValue={chartNumSolves}
           />
-          <button onClick={handleChartNumChange}>Reset Chart</button>
+          <button onClick={handleChartNumChange} className={dataStyles.updateButton}>Update Number of Solves</button>
         </>
       )}
     </div>

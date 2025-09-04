@@ -311,3 +311,23 @@
 .deleteAllSolves:active {
   transform: translateY(0);
 }
+
+
+.updateButton
+{
+  background-color: #00ffaa;
+  color: #121212;
+  margin: 8px;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.updateButton:hover {
+  background-color: #00ddaa;
+  transform: translateY(-2px);
+}
